@@ -52,6 +52,7 @@ a:hover { color: var(--muted); }
 }
 
 .navbar__wheel {
+  display: block;
   width: 100px;
   height: 100px;
   object-fit: cover;
@@ -125,23 +126,28 @@ section {
   outline-offset: 10px;
 }
 
-/* -- Education -- */
-.education {
+/* -- Education and Skills -- */
+.education,
+.skills {
   list-style: none;
   padding: 0;
   margin: 0;
 }
 
-.education li {
+.education li,
+.skills li {
   margin-bottom: 22px;
 }
 
 .education strong,
-.education span {
+.education span,
+.skills strong,
+.skills span {
   display: block;
 }
 
-.education span {
+.education span,
+.skills span {
   color: var(--muted);
 }
 
@@ -222,7 +228,7 @@ section {
   color: var(--bg);
 }
 
-/* -- Footer -- */
+/* -- footer -- */
 footer {
   padding: 24px;
   text-align: center;
