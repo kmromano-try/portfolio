@@ -4,7 +4,7 @@ sound.preload = "auto";
 sound.load();
 
 // react delay
-var delay = 300;
+var delay = 150;
 
 var wheel = document.getElementById("wheel");
 
